@@ -1,0 +1,30 @@
+#BlueJ class context
+comment0.target=MaquinaIngressos
+comment0.text=\n\ MaquinaIngressos\ modela\ uma\ m\u00E1quina\ de\ ingressos\ ing\u00EAnua\ que\n\ emite\ ingressos\ de\ pre\u00E7o\ fixo.\n\ O\ pre\u00E7o\ de\ um\ ingresso\ \u00E9\ definido\ atrav\u00E9s\ do\ construtor.\n\ \u00C9\ uma\ m\u00E1quina\ ing\u00EAnua\ porque\ ela\ confia\ que\ os\ clientes\n\ colocar\u00E3o\ a\ quantidade\ de\ dinheiro\ suficiente\ antes\ de\ tentar\n\ emitir\ um\ ingresso.\n\ Ela\ tamb\u00E9m\ assume\ que\ os\ clientes\ colocar\u00E3o\ quantidades\n\ razo\u00E1veis.\n\ \n\ Traduzido\ por\ Julio\ C\u00E9sar\ Alves\ -\ 2023-08-31\n\n\ @author\ David\ J.\ Barnes\ and\ Michael\ K\u00F6lling\n\ @version\ 2016.02.29\n
+comment1.params=custoIngresso\ nome
+comment1.target=MaquinaIngressos(int,\ java.lang.String)
+comment1.text=\n\ Cria\ uma\ m\u00E1quina\ que\ emite\ ingressos\ de\ um\ dado\ pre\u00E7o.\n\ Note\ que\ o\ pre\u00E7o\ deve\ ser\ maior\ que\ zero,\ e\ n\u00E3o\ tem\n\ nenhuma\ verifica\u00E7\u00E3o\ para\ garantir\ isso.\n
+comment2.params=nome
+comment2.target=MaquinaIngressos(java.lang.String)
+comment2.text=\n\ Cria\ uma\ m\u00E1quina\ que\ emite\ ingressos\ de\ um\ dado\ pre\u00E7o.\n\ Note\ que\ o\ pre\u00E7o\ deve\ ser\ maior\ que\ zero,\ e\ n\u00E3o\ tem\n\ nenhuma\ verifica\u00E7\u00E3o\ para\ garantir\ isso.\n
+comment3.params=
+comment3.target=int\ obterPreco()
+comment3.text=\n\ Retorna\ o\ pre\u00E7o\ do\ ingresso.\n
+comment4.params=
+comment4.target=int\ obterSaldo()
+comment4.text=\n\ Retorna\ a\ quantidade\ de\ dinheiro\ j\u00E1\ inserida\ para\ o\n\ pr\u00F3ximo\ ingresso.\n
+comment5.params=quantidade
+comment5.target=void\ inserirDinheiro(int)
+comment5.text=\n\ Recebe\ uma\ quantidade\ de\ dinheiro\ de\ um\ cliente.\n
+comment6.params=nomeComprador
+comment6.target=void\ imprimirIngresso(java.lang.String)
+comment6.text=\n\ Imprime\ um\ ingresso.\n\ Atualiza\ o\ total\ coletado\ e\ reduz\ o\ saldo\ para\ zero.\n
+comment7.params=
+comment7.target=int\ getTotal()
+comment7.text=\ Resposta\ 1.3\:\n\ Eh\ um\ metodo\ de\ acesso,\ pois\ acessa\ a\ variavel\ "total"\ e\ tras\ de\ volta\ o\n\ valor\ agregado\ a\ ela.\n
+comment8.params=
+comment8.target=void\ setEsvaziar()
+comment8.text=\ Resposta\ 1.4\:\n\ Eh\ um\ metodo\ de\ modificador,\ pois\ modifica\ o\ valor\ da\ variavel\ total\ para\n\ que\ quando\ chamado\ total\ \=\ 0.\n
+comment9.params=
+comment9.target=java.lang.String\ getNome()
+numComments=10
